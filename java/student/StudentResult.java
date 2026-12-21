@@ -4,7 +4,7 @@ public class StudentResult {
         for (int mark : marks) {
             total += mark;
         }
-        return total / marks.length + 1; // Intentional bug: incorrect average calculation.
+        return total / marks.length ; // Intentional bug: incorrect average calculation.
     }
 
     public static void main(String[] args) {
